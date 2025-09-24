@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | University Website Design</title>
+    <!-- Main layout & navigation styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- About section-specific styles ONLY for this page -->
+    <link rel="stylesheet" href="about.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="about-page">
+
+  <div class="announcement-bar">
+    <div class="announcement-ticker">
+      <span>
+        Notis: The NATA Exam Centre Address is: Lakeside Campus, Off Hennur Bagalur Main Road, Chagalatti, Bangalore
+      </span>
+    </div>
+  </div>
+
+  <section class="sub-header">
+      <nav class="navbar">
+          <div class="logo">
+              <img src="images/fcitlogo.jpg" alt="Logo" style="height:48px;">
+          </div>
+          <div class="nav-links" id="navLinks">
+              <a href="index.html">Home</a>
+              <a href="about.html" class="active">About</a>
+              <a href="course.html">Course</a>
+              <a href="academics.html">Academics</a>
+              <a href="contact.html">Contact</a>
+          </div>
+      </nav>
+  </section>
+
+  <!-- Moving Frame Slider (optional for About page, remove if not needed) -->
+  <section class="frame-slider">
+      <div class="slider-container">
+          <div class="slide fade">
+              <img src="images/background.jpg" alt="Campus Image 1">
+              <div class="slide-content">Welcome to Our Green Campus</div>
+          </div>
+          <div class="slide fade">
+              <img src="images/FCIT.png" alt="Campus Image 2">
+              <div class="slide-content">State-of-the-Art Facilities</div>
+          </div>
+          <div class="slide fade">
+              <img src="images/fcit_b1.jpeg" alt="Campus Image 3">
+              <div class="slide-content">Explore, Learn, Succeed</div>
+          </div>
+      </div>
+  </section>
+
+  <!-- ABOUT PAGE SPECIFIC SECTION -->
+  <main>
+    <header class="about-header">
+        <img src="images/fcitlogo.jpg" alt="GM University Logo">
+        <div class="about-title">About GM University</div>
+    </header>
+  
+    <section class="about-section">
+        <h2>Overview</h2>
+        <p>
+          GM University is dedicated to fostering quality human resources to advance science, technology, healthcare, economics, and social development for the nation and the global community. We develop talent by combining academic excellence, technical proficiency, and life skills that empower graduates to make lasting contributions to society.
+        </p>
+    </section>
+  
+    <section class="about-section">
+        <h2>Mission</h2>
+        <p>
+          Our mission is to nurture students with values, knowledge, and skills essential for 21st-century challenges. We strive to create a transformative educational environment that encourages innovation, leadership, and responsible citizenship.
+        </p>
+        <div class="about-values">
+          <ul>
+              <li>Academic Excellence</li>
+              <li>Research & Innovation</li>
+              <li>Inclusivity & Diversity</li>
+              <li>Global Citizenship</li>
+              <li>Societal Contribution</li>
+          </ul>
+        </div>
+    </section>
+  </main>
+
+  <section class="footer">
+      <h4>About Us</h4>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia inventore autem sequi similique unde ipsam assumenda veritatis in laboriosam dignissimos sit,<br> laborum quo dolorem minima animi iste qui consectetur molestiae!</p>
+      <div class="icons">
+          <i class="fa fa-facebook"></i>
+          <i class="fa fa-instagram"></i>
+          <i class="fa fa-twitter"></i>
+          <i class="fa fa-linkedin"></i>
+      </div>
+      <p>Made with <i class="fa fa-heart-o"></i> by Easy Tutorials</p>
+  </section>
+
+  <!-- Slideshow Script (for moving frame/slider section) -->
+  <script>
+  let slideIdx = 0;
+  showSlides();
+  function showSlides() {
+      const slides = document.getElementsByClassName("slide");
+      for(let i=0; i<slides.length; i++) { slides[i].style.display = "none"; }
+      slideIdx++;
+      if (slideIdx > slides.length) { slideIdx = 1; }
+      slides[slideIdx-1].style.display = "block";
+      setTimeout(showSlides, 3500);
+  }
+  </script>
+</body>
+</html>
